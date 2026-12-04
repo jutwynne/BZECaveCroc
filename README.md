@@ -5,7 +5,7 @@ Thermal Behavior of Crocodile Caves in Central Belize.
 Complete reference:
 Wynne, J.J., Shaffer, I.N., Roberts, J. 2026. Thermal Behavior of Crocodile Caves in Central Belize, Diversity 18: 750.
 
-Date: 16 November 2026
+Date: 26 November 2026
 
 Author: Wynne, J.J.
 
