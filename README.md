@@ -1,11 +1,13 @@
 The following are the R scripts for recreating several analyses presented in the publication:
 
-Thermal Behavior of Crocodile Caves in Central Belize, Diversity (In Review)
+Thermal Behavior of Crocodile Caves in Central Belize.
 
-Authors: Wynne, J.J., Shaffer, I.N., and Roberts, J.
+Complete reference:
+Wynne, J.J., Shaffer, I.N., Roberts, J. 2026. Thermal Behavior of Crocodile Caves in Central Belize, Diversity 18: 750.
 
 Date: 16 November 2026
 
+Author: Wynne, J.J.
 
 Analyses:
 1. Thermal threshold analyses using Lang (1979) data.
